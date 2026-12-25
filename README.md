@@ -4,6 +4,7 @@
 
 - [Единый исходник diagrams.net](buro-remonta-diagrams.drawio)
 - [Диаграмма классов](class-diagram-buro-remonta.svg)
+- [Подробный отчёт о проекте и изменениях](REPORT.txt)
 
 ### Диаграммы последовательности
 
