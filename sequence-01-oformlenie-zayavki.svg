@@ -1,1 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100"><style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:30px;font-weight:700}.subtitle{font-size:17px;fill:#526070}.actor{font-size:17px;font-weight:700}.small{font-size:14px;fill:#526070}.msg{font-size:15px;fill:#172033}.class-title{font-size:19px;font-weight:700}.class-text{font-size:15px}.classbox{fill:#fff;stroke:#4361ee;stroke-width:2}.header{fill:#e9efff;stroke:#4361ee;stroke-width:2}.lifeline{stroke:#94a3b8;stroke-width:2;stroke-dasharray:7 7}.arrow{stroke:#4361ee;stroke-width:2.5;fill:none;marker-end:url(#arrow)}.return{stroke:#94a3b8;stroke-width:2;stroke-dasharray:7 5;fill:none;marker-end:url(#arrowgray)}.state{fill:#fff;stroke:#4361ee;stroke-width:2.5}.active{fill:#e9efff;stroke:#4361ee;stroke-width:3}.note{fill:#fff7d6;stroke:#d69e2e;stroke-width:2}.panel{fill:#f8fafc;stroke:#d7e0ef;stroke-width:2}</style><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 z" fill="#4361ee"/></marker><marker id="arrowgray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 z" fill="#94a3b8"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text class="title" x="700" y="46" text-anchor="middle">Диаграмма последовательности — Оформление заявки</text><text class="subtitle" x="700" y="76" text-anchor="middle">Вертикальный сценарий взаимодействия, чтение сверху вниз</text><rect class="panel" x="80" y="105" width="240" height="58" rx="12"/><text class="actor" x="200" y="141" text-anchor="middle">Клиент</text><line class="lifeline" x1="200" y1="163" x2="200" y2="1010"/><rect class="panel" x="410" y="105" width="240" height="58" rx="12"/><text class="actor" x="530" y="141" text-anchor="middle">WPF-клиент</text><line class="lifeline" x1="530" y1="163" x2="530" y2="1010"/><rect class="panel" x="740" y="105" width="240" height="58" rx="12"/><text class="actor" x="860" y="141" text-anchor="middle">Заявка</text><line class="lifeline" x1="860" y1="163" x2="860" y2="1010"/><rect class="panel" x="1070" y="105" width="240" height="58" rx="12"/><text class="actor" x="1190" y="141" text-anchor="middle">Диспетчер</text><line class="lifeline" x1="1190" y1="163" x2="1190" y2="1010"/><path class="arrow" d="M200 205 L530 205"/><text class="msg" x="365.0" y="195" text-anchor="middle">Заполнить данные заявки</text><path class="arrow" d="M530 300 L860 300"/><text class="msg" x="695.0" y="290" text-anchor="middle">Создать заявку</text><path class="return" d="M860 338 L530 338"/><text class="small" x="695.0" y="330" text-anchor="middle">Заявка зарегистрирована</text><path class="arrow" d="M860 433 L1190 433"/><text class="msg" x="1025.0" y="423" text-anchor="middle">Передать заявку на проверку</text><path class="arrow" d="M1190 528 L860 528"/><text class="msg" x="1025.0" y="518" text-anchor="middle">Проверить и принять заявку</text><path class="return" d="M860 566 L1190 566"/><text class="small" x="1025.0" y="558" text-anchor="middle">Заявка принята</text><path class="arrow" d="M860 661 L530 661"/><text class="msg" x="695.0" y="651" text-anchor="middle">Показать номер заявки</text><path class="arrow" d="M530 756 L200 756"/><text class="msg" x="365.0" y="746" text-anchor="middle">Отобразить подтверждение</text><circle cx="700" cy="1040" r="13" fill="#4361ee"/><text class="small" x="724" y="1046">Сценарий завершён</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100">
+  <style>
+    text{font-family:Arial,sans-serif;fill:#172033}
+    .title{font-size:30px;font-weight:700}
+    .subtitle{font-size:17px;fill:#526070}
+    .actor{font-size:17px;font-weight:700}
+    .small{font-size:14px;fill:#526070}
+    .msg{font-size:15px;fill:#172033}
+    .lifeline{stroke:#94a3b8;stroke-width:2;stroke-dasharray:7 7}
+    .arrow{stroke:#4361ee;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+    .return{stroke:#94a3b8;stroke-width:2;stroke-dasharray:7 5;fill:none;marker-end:url(#arrowgray)}
+    .panel{fill:#f8fafc;stroke:#d7e0ef;stroke-width:2}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#4361ee"/>
+    </marker>
+    <marker id="arrowgray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <text class="title" x="700" y="46" text-anchor="middle">Диаграмма последовательности — Оформление заявки</text>
+  <text class="subtitle" x="700" y="76" text-anchor="middle">Диспетчер проверяет заявку, WPF-клиент показывает решение клиенту</text>
+
+  <rect class="panel" x="80" y="105" width="240" height="58" rx="12"/>
+  <text class="actor" x="200" y="141" text-anchor="middle">Клиент</text>
+  <line class="lifeline" x1="200" y1="163" x2="200" y2="1010"/>
+  <rect class="panel" x="410" y="105" width="240" height="58" rx="12"/>
+  <text class="actor" x="530" y="141" text-anchor="middle">WPF-клиент</text>
+  <line class="lifeline" x1="530" y1="163" x2="530" y2="1010"/>
+  <rect class="panel" x="740" y="105" width="240" height="58" rx="12"/>
+  <text class="actor" x="860" y="141" text-anchor="middle">Заявка</text>
+  <line class="lifeline" x1="860" y1="163" x2="860" y2="1010"/>
+  <rect class="panel" x="1070" y="105" width="240" height="58" rx="12"/>
+  <text class="actor" x="1190" y="141" text-anchor="middle">Диспетчер</text>
+  <line class="lifeline" x1="1190" y1="163" x2="1190" y2="1010"/>
+
+  <path class="arrow" d="M200 205 L530 205"/>
+  <text class="msg" x="365" y="195" text-anchor="middle">Заполнить и отправить заявку</text>
+
+  <path class="arrow" d="M530 300 L860 300"/>
+  <text class="msg" x="695" y="290" text-anchor="middle">Создать заявку</text>
+  <path class="return" d="M860 345 L530 345"/>
+  <text class="small" x="695" y="337" text-anchor="middle">Номер, статус «На проверке»</text>
+
+  <path class="arrow" d="M860 440 L1190 440"/>
+  <text class="msg" x="1025" y="430" text-anchor="middle">Передать заявку диспетчеру на проверку</text>
+
+  <path class="arrow" d="M1190 540 L860 540"/>
+  <text class="msg" x="1025" y="530" text-anchor="middle">Проверить и принять / отклонить</text>
+  <path class="return" d="M860 590 L1190 590"/>
+  <text class="small" x="1025" y="582" text-anchor="middle">Сохранённое решение и статус</text>
+
+  <path class="return" d="M860 690 L530 690"/>
+  <text class="small" x="695" y="682" text-anchor="middle">Передать решение и статус заявки</text>
+
+  <path class="arrow" d="M530 790 L200 790"/>
+  <text class="msg" x="365" y="780" text-anchor="middle">Показать номер заявки и решение</text>
+
+  <circle cx="700" cy="1040" r="13" fill="#4361ee"/>
+  <text class="small" x="724" y="1046">Сценарий завершён</text>
+</svg>

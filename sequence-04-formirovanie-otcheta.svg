@@ -1,1 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100"><style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:30px;font-weight:700}.subtitle{font-size:17px;fill:#526070}.actor{font-size:17px;font-weight:700}.small{font-size:14px;fill:#526070}.msg{font-size:15px;fill:#172033}.class-title{font-size:19px;font-weight:700}.class-text{font-size:15px}.classbox{fill:#fff;stroke:#4361ee;stroke-width:2}.header{fill:#e9efff;stroke:#4361ee;stroke-width:2}.lifeline{stroke:#94a3b8;stroke-width:2;stroke-dasharray:7 7}.arrow{stroke:#4361ee;stroke-width:2.5;fill:none;marker-end:url(#arrow)}.return{stroke:#94a3b8;stroke-width:2;stroke-dasharray:7 5;fill:none;marker-end:url(#arrowgray)}.state{fill:#fff;stroke:#4361ee;stroke-width:2.5}.active{fill:#e9efff;stroke:#4361ee;stroke-width:3}.note{fill:#fff7d6;stroke:#d69e2e;stroke-width:2}.panel{fill:#f8fafc;stroke:#d7e0ef;stroke-width:2}</style><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 z" fill="#4361ee"/></marker><marker id="arrowgray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 z" fill="#94a3b8"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text class="title" x="700" y="46" text-anchor="middle">Диаграмма последовательности — Формирование отчёта</text><text class="subtitle" x="700" y="76" text-anchor="middle">Вертикальный сценарий взаимодействия, чтение сверху вниз</text><rect class="panel" x="80" y="105" width="240" height="58" rx="12"/><text class="actor" x="200" y="141" text-anchor="middle">Руководитель</text><line class="lifeline" x1="200" y1="163" x2="200" y2="1010"/><rect class="panel" x="410" y="105" width="240" height="58" rx="12"/><text class="actor" x="530" y="141" text-anchor="middle">WPF-клиент</text><line class="lifeline" x1="530" y1="163" x2="530" y2="1010"/><rect class="panel" x="740" y="105" width="240" height="58" rx="12"/><text class="actor" x="860" y="141" text-anchor="middle">Сервис отчётов</text><line class="lifeline" x1="860" y1="163" x2="860" y2="1010"/><rect class="panel" x="1070" y="105" width="240" height="58" rx="12"/><text class="actor" x="1190" y="141" text-anchor="middle">Реестр заказов</text><line class="lifeline" x1="1190" y1="163" x2="1190" y2="1010"/><path class="arrow" d="M200 205 L530 205"/><text class="msg" x="365.0" y="195" text-anchor="middle">Выбрать период и тип отчёта</text><path class="arrow" d="M530 300 L860 300"/><text class="msg" x="695.0" y="290" text-anchor="middle">Запросить данные за период</text><path class="arrow" d="M860 395 L1190 395"/><text class="msg" x="1025.0" y="385" text-anchor="middle">Получить закрытые заказы</text><path class="return" d="M1190 433 L860 433"/><text class="small" x="1025.0" y="425" text-anchor="middle">Список заказов</text><path class="arrow" d="M860 528 L1190 528"/><text class="msg" x="1025.0" y="518" text-anchor="middle">Рассчитать показатели</text><path class="return" d="M1190 566 L860 566"/><text class="small" x="1025.0" y="558" text-anchor="middle">Агрегированные данные</text><path class="arrow" d="M860 661 L530 661"/><text class="msg" x="695.0" y="651" text-anchor="middle">Сформировать отчёт</text><path class="return" d="M530 699 L860 699"/><text class="small" x="695.0" y="691" text-anchor="middle">Готовый отчёт</text><path class="arrow" d="M530 794 L200 794"/><text class="msg" x="365.0" y="784" text-anchor="middle">Показать и экспортировать отчёт</text><circle cx="700" cy="1040" r="13" fill="#4361ee"/><text class="small" x="724" y="1046">Сценарий завершён</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100">
+  <style>
+    text{font-family:Arial,sans-serif;fill:#172033}
+    .title{font-size:30px;font-weight:700}
+    .subtitle{font-size:17px;fill:#526070}
+    .actor{font-size:17px;font-weight:700}
+    .small{font-size:14px;fill:#526070}
+    .msg{font-size:15px;fill:#172033}
+    .lifeline{stroke:#94a3b8;stroke-width:2;stroke-dasharray:7 7}
+    .arrow{stroke:#4361ee;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+    .return{stroke:#94a3b8;stroke-width:2;stroke-dasharray:7 5;fill:none;marker-end:url(#arrowgray)}
+    .panel{fill:#f8fafc;stroke:#d7e0ef;stroke-width:2}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#4361ee"/>
+    </marker>
+    <marker id="arrowgray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <text class="title" x="700" y="46" text-anchor="middle">Диаграмма последовательности — Формирование отчёта</text>
+  <text class="subtitle" x="700" y="76" text-anchor="middle">Один запрос к реестру заказов; реестр получает закрытые заказы из БД</text>
+
+  <rect class="panel" x="45" y="105" width="200" height="58" rx="12"/>
+  <text class="actor" x="145" y="141" text-anchor="middle">Руководитель</text>
+  <line class="lifeline" x1="145" y1="163" x2="145" y2="1010"/>
+  <rect class="panel" x="315" y="105" width="200" height="58" rx="12"/>
+  <text class="actor" x="415" y="141" text-anchor="middle">WPF-клиент</text>
+  <line class="lifeline" x1="415" y1="163" x2="415" y2="1010"/>
+  <rect class="panel" x="585" y="105" width="200" height="58" rx="12"/>
+  <text class="actor" x="685" y="141" text-anchor="middle">Сервис отчётов</text>
+  <line class="lifeline" x1="685" y1="163" x2="685" y2="1010"/>
+  <rect class="panel" x="855" y="105" width="200" height="58" rx="12"/>
+  <text class="actor" x="955" y="141" text-anchor="middle">Реестр заказов</text>
+  <line class="lifeline" x1="955" y1="163" x2="955" y2="1010"/>
+  <rect class="panel" x="1125" y="105" width="200" height="58" rx="12"/>
+  <text class="actor" x="1225" y="141" text-anchor="middle">БД</text>
+  <line class="lifeline" x1="1225" y1="163" x2="1225" y2="1010"/>
+
+  <path class="arrow" d="M145 205 L415 205"/>
+  <text class="msg" x="280" y="195" text-anchor="middle">Выбрать период и запросить отчёт</text>
+
+  <path class="arrow" d="M415 295 L685 295"/>
+  <text class="msg" x="550" y="285" text-anchor="middle">Сформировать отчёт за период</text>
+
+  <path class="arrow" d="M685 385 L955 385"/>
+  <text class="msg" x="820" y="375" text-anchor="middle">Получить закрытые заказы за период</text>
+
+  <path class="arrow" d="M955 475 L1225 475"/>
+  <text class="msg" x="1090" y="465" text-anchor="middle">Запросить закрытые заказы за период</text>
+  <path class="return" d="M1225 530 L955 530"/>
+  <text class="small" x="1090" y="522" text-anchor="middle">Список закрытых заказов</text>
+
+  <path class="return" d="M955 620 L685 620"/>
+  <text class="small" x="820" y="612" text-anchor="middle">Закрытые заказы</text>
+
+  <path class="arrow" d="M685 695 L760 695 L760 745 L685 745"/>
+  <text class="msg" x="845" y="688" text-anchor="middle">Сформировать отчёт по полученным заказам</text>
+
+  <path class="return" d="M685 820 L415 820"/>
+  <text class="small" x="550" y="812" text-anchor="middle">Передать данные отчёта</text>
+
+  <path class="arrow" d="M415 910 L145 910"/>
+  <text class="msg" x="280" y="900" text-anchor="middle">Показать и экспортировать отчёт</text>
+
+  <circle cx="700" cy="1040" r="13" fill="#4361ee"/>
+  <text class="small" x="724" y="1046">Сценарий завершён</text>
+</svg>

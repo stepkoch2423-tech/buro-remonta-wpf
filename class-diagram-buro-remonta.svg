@@ -1,1 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="930" viewBox="0 0 1400 930"><style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:30px;font-weight:700}.subtitle{font-size:17px;fill:#526070}.actor{font-size:17px;font-weight:700}.small{font-size:14px;fill:#526070}.msg{font-size:15px;fill:#172033}.class-title{font-size:19px;font-weight:700}.class-text{font-size:15px}.classbox{fill:#fff;stroke:#4361ee;stroke-width:2}.header{fill:#e9efff;stroke:#4361ee;stroke-width:2}.lifeline{stroke:#94a3b8;stroke-width:2;stroke-dasharray:7 7}.arrow{stroke:#4361ee;stroke-width:2.5;fill:none;marker-end:url(#arrow)}.return{stroke:#94a3b8;stroke-width:2;stroke-dasharray:7 5;fill:none;marker-end:url(#arrowgray)}.state{fill:#fff;stroke:#4361ee;stroke-width:2.5}.active{fill:#e9efff;stroke:#4361ee;stroke-width:3}.note{fill:#fff7d6;stroke:#d69e2e;stroke-width:2}.panel{fill:#f8fafc;stroke:#d7e0ef;stroke-width:2}</style><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 z" fill="#4361ee"/></marker><marker id="arrowgray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 z" fill="#94a3b8"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text class="title" x="700" y="46" text-anchor="middle">Диаграмма классов — Бюро ремонта</text><text class="subtitle" x="700" y="76" text-anchor="middle">Основные классы и связи. Ссылка на заявку хранится в заказе.</text><rect class="classbox" x="90" y="180" width="300" height="190" rx="10"/><rect class="header" x="90" y="180" width="300" height="42" rx="10"/><text class="class-title" x="240.0" y="207" text-anchor="middle">User</text><line x1="90" y1="222" x2="390" y2="222" stroke="#4361ee"/><text class="class-text" x="106" y="250">- id: int</text><text class="class-text" x="106" y="275">- fullName: string</text><text class="class-text" x="106" y="300">- phone: string</text><text class="class-text" x="106" y="325">+ authenticate()</text><rect class="classbox" x="530" y="150" width="340" height="220" rx="10"/><rect class="header" x="530" y="150" width="340" height="42" rx="10"/><text class="class-title" x="700.0" y="177" text-anchor="middle">RepairOrder</text><line x1="530" y1="192" x2="870" y2="192" stroke="#4361ee"/><text class="class-text" x="546" y="220">- id: int</text><text class="class-text" x="546" y="245">- requestNumber: string</text><text class="class-text" x="546" y="270">- status: OrderStatus</text><text class="class-text" x="546" y="295">- plannedDate: DateTime</text><text class="class-text" x="546" y="320">+ changeStatus()</text><text class="class-text" x="546" y="345">+ close()</text><rect class="classbox" x="1010" y="180" width="300" height="190" rx="10"/><rect class="header" x="1010" y="180" width="300" height="42" rx="10"/><text class="class-title" x="1160.0" y="207" text-anchor="middle">Service</text><line x1="1010" y1="222" x2="1310" y2="222" stroke="#4361ee"/><text class="class-text" x="1026" y="250">- id: int</text><text class="class-text" x="1026" y="275">- name: string</text><text class="class-text" x="1026" y="300">- price: decimal</text><text class="class-text" x="1026" y="325">+ calculatePrice()</text><rect class="classbox" x="90" y="540" width="300" height="190" rx="10"/><rect class="header" x="90" y="540" width="300" height="42" rx="10"/><text class="class-title" x="240.0" y="567" text-anchor="middle">Master</text><line x1="90" y1="582" x2="390" y2="582" stroke="#4361ee"/><text class="class-text" x="106" y="610">- id: int</text><text class="class-text" x="106" y="635">- specialization: string</text><text class="class-text" x="106" y="660">- isAvailable: bool</text><text class="class-text" x="106" y="685">+ acceptOrder()</text><rect class="classbox" x="530" y="540" width="340" height="190" rx="10"/><rect class="header" x="530" y="540" width="340" height="42" rx="10"/><text class="class-title" x="700.0" y="567" text-anchor="middle">Notification</text><line x1="530" y1="582" x2="870" y2="582" stroke="#4361ee"/><text class="class-text" x="546" y="610">- id: int</text><text class="class-text" x="546" y="635">- text: string</text><text class="class-text" x="546" y="660">- sentAt: DateTime</text><text class="class-text" x="546" y="685">+ send()</text><rect class="classbox" x="1010" y="540" width="300" height="190" rx="10"/><rect class="header" x="1010" y="540" width="300" height="42" rx="10"/><text class="class-title" x="1160.0" y="567" text-anchor="middle">Report</text><line x1="1010" y1="582" x2="1310" y2="582" stroke="#4361ee"/><text class="class-text" x="1026" y="610">- period: string</text><text class="class-text" x="1026" y="635">- totalOrders: int</text><text class="class-text" x="1026" y="660">+ generate()</text><text class="class-text" x="1026" y="685">+ export()</text><path class="arrow" d="M390 275 L530 260"/><text class="small" x="460.0" y="257.5" text-anchor="middle">пользователь оформляет заказ</text><path class="arrow" d="M870 260 L1010 275"/><text class="small" x="940.0" y="257.5" text-anchor="middle">заказ использует услугу</text><path class="arrow" d="M700 370 L240 540"/><text class="small" x="470.0" y="445.0" text-anchor="middle">заказ назначен мастеру</text><path class="arrow" d="M700 370 L700 540"/><text class="small" x="700.0" y="445.0" text-anchor="middle">заказ создаёт уведомления</text><path class="arrow" d="M870 635 L1010 635"/><text class="small" x="940.0" y="625.0" text-anchor="middle">отчёт строится по заказам</text><rect class="note" x="270" y="820" width="860" height="66" rx="14"/><text class="small" x="700" y="859" text-anchor="middle">Ссылка на исходную заявку представлена атрибутом requestNumber в RepairOrder.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="930" viewBox="0 0 1400 930">
+  <style>
+    text{font-family:Arial,sans-serif;fill:#172033}
+    .title{font-size:30px;font-weight:700}
+    .subtitle{font-size:17px;fill:#526070}
+    .small{font-size:14px;fill:#526070}
+    .class-title{font-size:19px;font-weight:700}
+    .class-text{font-size:15px}
+    .classbox{fill:#fff;stroke:#4361ee;stroke-width:2}
+    .header{fill:#e9efff;stroke:#4361ee;stroke-width:2}
+    .association{stroke:#4361ee;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+    .dependency{stroke:#94a3b8;stroke-width:2.5;stroke-dasharray:7 5;fill:none;marker-end:url(#arrowgray)}
+    .note{fill:#fff7d6;stroke:#d69e2e;stroke-width:2}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6" fill="none" stroke="#4361ee" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrowgray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <text class="title" x="700" y="46" text-anchor="middle">Диаграмма классов — Бюро ремонта</text>
+  <text class="subtitle" x="700" y="76" text-anchor="middle">Направления связей и кратности классов</text>
+
+  <rect class="classbox" x="90" y="180" width="300" height="190" rx="10"/>
+  <rect class="header" x="90" y="180" width="300" height="42" rx="10"/>
+  <text class="class-title" x="240" y="207" text-anchor="middle">User</text>
+  <line x1="90" y1="222" x2="390" y2="222" stroke="#4361ee"/>
+  <text class="class-text" x="106" y="250">- id: int</text>
+  <text class="class-text" x="106" y="275">- fullName: string</text>
+  <text class="class-text" x="106" y="300">- phone: string</text>
+  <text class="class-text" x="106" y="325">+ authenticate()</text>
+
+  <rect class="classbox" x="530" y="150" width="340" height="220" rx="10"/>
+  <rect class="header" x="530" y="150" width="340" height="42" rx="10"/>
+  <text class="class-title" x="700" y="177" text-anchor="middle">RepairOrder</text>
+  <line x1="530" y1="192" x2="870" y2="192" stroke="#4361ee"/>
+  <text class="class-text" x="546" y="220">- id: int</text>
+  <text class="class-text" x="546" y="245">- requestNumber: string</text>
+  <text class="class-text" x="546" y="270">- status: OrderStatus</text>
+  <text class="class-text" x="546" y="295">- plannedDate: DateTime</text>
+  <text class="class-text" x="546" y="320">+ changeStatus()</text>
+  <text class="class-text" x="546" y="345">+ close()</text>
+
+  <rect class="classbox" x="1010" y="180" width="300" height="190" rx="10"/>
+  <rect class="header" x="1010" y="180" width="300" height="42" rx="10"/>
+  <text class="class-title" x="1160" y="207" text-anchor="middle">Service</text>
+  <line x1="1010" y1="222" x2="1310" y2="222" stroke="#4361ee"/>
+  <text class="class-text" x="1026" y="250">- id: int</text>
+  <text class="class-text" x="1026" y="275">- name: string</text>
+  <text class="class-text" x="1026" y="300">- price: decimal</text>
+  <text class="class-text" x="1026" y="325">+ calculatePrice()</text>
+
+  <rect class="classbox" x="90" y="540" width="300" height="190" rx="10"/>
+  <rect class="header" x="90" y="540" width="300" height="42" rx="10"/>
+  <text class="class-title" x="240" y="567" text-anchor="middle">Master</text>
+  <line x1="90" y1="582" x2="390" y2="582" stroke="#4361ee"/>
+  <text class="class-text" x="106" y="610">- id: int</text>
+  <text class="class-text" x="106" y="635">- specialization: string</text>
+  <text class="class-text" x="106" y="660">- isAvailable: bool</text>
+  <text class="class-text" x="106" y="685">+ acceptOrder()</text>
+
+  <rect class="classbox" x="530" y="540" width="340" height="190" rx="10"/>
+  <rect class="header" x="530" y="540" width="340" height="42" rx="10"/>
+  <text class="class-title" x="700" y="567" text-anchor="middle">Notification</text>
+  <line x1="530" y1="582" x2="870" y2="582" stroke="#4361ee"/>
+  <text class="class-text" x="546" y="610">- id: int</text>
+  <text class="class-text" x="546" y="635">- text: string</text>
+  <text class="class-text" x="546" y="660">- sentAt: DateTime</text>
+  <text class="class-text" x="546" y="685">+ send()</text>
+
+  <rect class="classbox" x="1010" y="540" width="300" height="190" rx="10"/>
+  <rect class="header" x="1010" y="540" width="300" height="42" rx="10"/>
+  <text class="class-title" x="1160" y="567" text-anchor="middle">Report</text>
+  <line x1="1010" y1="582" x2="1310" y2="582" stroke="#4361ee"/>
+  <text class="class-text" x="1026" y="610">- period: string</text>
+  <text class="class-text" x="1026" y="635">- totalOrders: int</text>
+  <text class="class-text" x="1026" y="660">+ generate()</text>
+  <text class="class-text" x="1026" y="685">+ export()</text>
+
+  <path class="association" d="M390 275 L530 260"/>
+  <text class="small" x="460" y="251" text-anchor="middle">оформляет</text>
+  <text class="small" x="407" y="267">1</text>
+  <text class="small" x="508" y="247" text-anchor="end">0..*</text>
+
+  <path class="association" d="M870 260 L1010 275"/>
+  <text class="small" x="940" y="251" text-anchor="middle">использует услугу</text>
+  <text class="small" x="892" y="247">0..*</text>
+  <text class="small" x="995" y="267" text-anchor="end">1</text>
+
+  <path class="association" d="M600 370 L360 540"/>
+  <text class="small" x="475" y="445" text-anchor="middle">назначается мастеру</text>
+  <text class="small" x="615" y="389">0..*</text>
+  <text class="small" x="371" y="535" text-anchor="end">0..1</text>
+
+  <path class="association" d="M700 370 L700 540"/>
+  <text class="small" x="700" y="445" text-anchor="middle">создаёт уведомления</text>
+  <text class="small" x="710" y="390">1</text>
+  <text class="small" x="710" y="530">0..*</text>
+
+  <path class="dependency" d="M1010 610 L870 350"/>
+  <text class="small" x="959" y="470" text-anchor="middle" style="paint-order:stroke;stroke:#fff;stroke-width:5">использует закрытые заказы</text>
+
+  <rect class="note" x="270" y="820" width="860" height="66" rx="14"/>
+  <text class="small" x="700" y="859" text-anchor="middle">Отчёт формируется по закрытым заказам RepairOrder.</text>
+</svg>
